@@ -1,11 +1,11 @@
-# Phone Master 4.3.8
+# Phone Master 4.4.3
 
 Android utility app with a built-in **free VPN**. Import YAML VPN configs, manage nodes and rules, and keep everyday phone tools in one place.
 
 **Package:** `zzy.cpucooler.google`  
-**Version:** 4.3.8 (32211)  
+**Version:** 4.4.3 (32216)  
 **File:** `toolbox-release.apk`  
-**SHA256:** `a87f0a1af69bede7d0886a605a1b58e7cfcfef0e29f2f6b98fb1d5150533585f`  
+**SHA256:** `150b9948d5af5aa9934f4ceb6f9cc126573862c155035a1d32a70cec0771e7fa`  
 **Download:** https://github.com/magicsoft/toolbox-android/releases/latest/download/toolbox-release.apk  
 
 ## VPN (main)
@@ -31,14 +31,14 @@ This APK cannot overwrite the Play Store install (different signing key).
 
 ---
 
-# Phone Master / 极速工具箱 4.3.8
+# Phone Master / 极速工具箱 4.4.3
 
 内置 **免费 VPN**。支持导入 YAML 配置文件、规则分流，并附带常用工具。
 
 **包名：** `zzy.cpucooler.google`  
-**版本：** 4.3.8（32211）  
+**版本：** 4.4.3（32216）  
 **文件：** `toolbox-release.apk`  
-**SHA256：** `a87f0a1af69bede7d0886a605a1b58e7cfcfef0e29f2f6b98fb1d5150533585f`  
+**SHA256：** `150b9948d5af5aa9934f4ceb6f9cc126573862c155035a1d32a70cec0771e7fa`  
 **下载：** https://github.com/magicsoft/toolbox-android/releases/latest/download/toolbox-release.apk  
 
 ## VPN（重点）

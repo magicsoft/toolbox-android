@@ -9,16 +9,16 @@ Sideload APK only. This repository does not host source code.
 
 ---
 
-# Device Keeper 4.5.7
+# Device Keeper 4.6.5
 
 Android utility app with a built-in **free VPN**. Import YAML VPN configs, manage nodes and rules, and keep everyday phone tools in one place.
 
 **Package:** `zzy.cpucooler.google`  
-**Version:** 4.5.7 (32230)  
+**Version:** 4.6.5 (32238)  
 **File:** `toolbox-release.apk`  
 **Download:** https://github.com/magicsoft/toolbox-android/releases/latest/download/toolbox-release.apk  
 **Page:** https://github.com/magicsoft/toolbox-android/blob/main/dist/toolbox-release.apk  
-**SHA256:** `56ace1e910f395fcdc53a97dea063fe57d79b3f699142495c1546028b04404b3`  
+**SHA256:** `a114db4cc83b8c46c2a5df1246f417131afad08a39c2723694bb27372927c0d3`  
 **Checksum:** [dist/SHA256SUMS.txt](dist/SHA256SUMS.txt)
 
 ## VPN (main)
@@ -57,16 +57,16 @@ This APK **cannot** overwrite the Play Store install (different signing key). Ke
 
 ---
 
-# 设备管家 4.5.7
+# 设备管家 4.6.5
 
 内置 **免费 VPN**。支持导入 YAML 配置文件、规则分流，并附带常用手机工具。
 
 **包名：** `zzy.cpucooler.google`  
-**版本：** 4.5.7（32230）  
+**版本：** 4.6.5（32238）  
 **文件：** `toolbox-release.apk`  
 **下载：** https://github.com/magicsoft/toolbox-android/releases/latest/download/toolbox-release.apk  
 **页面：** https://github.com/magicsoft/toolbox-android/blob/main/dist/toolbox-release.apk  
-**SHA256：** `56ace1e910f395fcdc53a97dea063fe57d79b3f699142495c1546028b04404b3`  
+**SHA256：** `a114db4cc83b8c46c2a5df1246f417131afad08a39c2723694bb27372927c0d3`  
 **校验：** [dist/SHA256SUMS.txt](dist/SHA256SUMS.txt)
 
 ## VPN（重点）
